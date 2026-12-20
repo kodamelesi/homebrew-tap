@@ -1,6 +1,6 @@
 cask "mdviewer" do
-  version "0.11.0"
-  sha256 "f6158af1c91f901e9076eabdb71abd31c8693cb7f959d1127572ba34a57add71"
+  version "0.11.1"
+  sha256 "44fefa9401c789dfc0ef26b6c8e96c6f3f77e0c31f9d10ccde1c59fa3e63ca96"
 
   url "https://github.com/kodamelesi/mdV/releases/download/v#{version}/MDViewer_#{version}_macos-universal.dmg"
   name "MDViewer"
